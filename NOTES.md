@@ -13,6 +13,19 @@ filterable stats. Not a coding background; built with heavy AI assistance,
 so the code is commented more generously than usual and the docs assume no
 prior React Native/Expo knowledge.
 
+## Planned for Monday 4 Jan 2027 – first this Hub update, then the Signer
+
+Decided 28 Dec 2026 (Raphael): from the next release the KLV Signer only signs
+texts in ONE writing system with digits, spaces and plain keyboard punctuation
+(no emoji, symbols, special dashes or quotation marks) – see the Signer's
+OPEN-FINDINGS.md. The Hub's chat sign-in and group-vote texts
+(`app/chat/postman/src/kleverProof.js`, `signInText` and `voteProofText`) use a
+long dash "–" in their title line ("Devikins Legacy Hub – chat sign-in"); it
+must become a normal "-". **Order:** this Hub update is released first, then
+the Signer update – otherwise the new Signer refuses the Hub's sign-in. Check
+the postman (server) side too: if it rebuilds the text to verify the signature,
+the server and the app must change together.
+
 ## Devi's FAQ is documentation too - keep it in sync
 
 Whenever a user-facing feature gets added or changed, add/update an entry
